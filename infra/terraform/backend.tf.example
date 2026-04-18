@@ -1,0 +1,13 @@
+# After the first apply with local state:
+# 1. Note outputs: terraform_state_bucket, terraform_lock_table
+# 2. Copy this file to environments/dev/backend.tf and fill in values.
+# 3. Run: terraform -chdir=infra/terraform/environments/dev init -migrate-state
+# terraform {
+#   backend "s3" {
+#     bucket         = "devsecops-demo-tfstate-123456789012"
+#     key            = "dev/terraform.tfstate"
+#     region         = "eu-west-2"
+#     dynamodb_table = "devsecops-demo-tf-lock"
+#     encrypt        = true
+#   }
+# }

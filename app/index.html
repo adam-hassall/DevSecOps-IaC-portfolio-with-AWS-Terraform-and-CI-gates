@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DevSecOps — Static Site on AWS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <p class="eyebrow">Portfolio demo</p>
+      <h1>Secure static delivery on AWS</h1>
+      <p class="lead">
+        This page is published from a private S3 bucket and served through
+        CloudFront with origin access controls — infrastructure defined in
+        Terraform, with security checks in CI.
+      </p>
+      <ul class="checks">
+        <li>IaC: Terraform modules for static hosting and GitHub OIDC</li>
+        <li>Shift-left: Checkov, TFLint, Gitleaks, <code>fmt</code> / <code>validate</code></li>
+        <li>CI auth: short-lived AWS credentials via OIDC (no long-lived keys)</li>
+      </ul>
+    </main>
+  </body>
+</html>
