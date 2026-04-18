@@ -156,12 +156,6 @@ infra/terraform/
   dependabot.yml
 ```
 
-## Talking points for your CV or interviews
-
-- You **designed least-privilege CI** using GitHub’s OIDC integration instead of storing static AWS keys.
-- You **separated duties**: broad read-only visibility for refresh/plan, plus **explicit** state object and lock table permissions.
-- You **shifted security left** with mandatory IaC scanning (Checkov), linting (TFLint), and **secret detection** (Gitleaks) on every change.
-- You can explain **trade-offs**: default CloudFront certificate vs bringing your own domain and ACM; when to add WAF, custom error pages, and S3 access logging for the origin bucket in higher environments.
 
 ## License
 
